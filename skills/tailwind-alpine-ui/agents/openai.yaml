@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tailwind Alpine UI"
+  short_description: "Tailwind layouts with Alpine behavior"
+  default_prompt: "Use $tailwind-alpine-ui to refine Tailwind and Alpine UI behavior."

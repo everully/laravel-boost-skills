@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laravel DTOs"
+  short_description: "Spatie Data DTO conventions"
+  default_prompt: "Use $laravel-dtos to create typed data objects for a Laravel feature."

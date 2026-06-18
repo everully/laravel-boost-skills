@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laravel Testing"
+  short_description: "Pest tests for Laravel apps"
+  default_prompt: "Use $laravel-testing to write focused Pest coverage for a Laravel change."

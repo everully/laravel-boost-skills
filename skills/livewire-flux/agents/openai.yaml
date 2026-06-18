@@ -1,0 +1,4 @@
+interface:
+  display_name: "Livewire Flux"
+  short_description: "Livewire components with Flux UI"
+  default_prompt: "Use $livewire-flux to build a Livewire and Flux interface."

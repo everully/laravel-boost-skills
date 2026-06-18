@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laravel Enums"
+  short_description: "Typed enum conventions for Laravel apps"
+  default_prompt: "Use $laravel-enums to model status values and fixed option sets."

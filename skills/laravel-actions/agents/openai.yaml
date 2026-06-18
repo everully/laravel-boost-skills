@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laravel Actions"
+  short_description: "Domain actions with handle methods"
+  default_prompt: "Use $laravel-actions to implement Laravel domain logic in action classes."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laravel Architecture"
+  short_description: "Domain-first Laravel architecture"
+  default_prompt: "Use $laravel-architecture to design a domain-first Laravel feature."

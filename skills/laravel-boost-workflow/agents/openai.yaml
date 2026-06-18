@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laravel Boost Workflow"
+  short_description: "Use Boost before Laravel changes"
+  default_prompt: "Use $laravel-boost-workflow to plan and verify a Laravel change with Boost."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laravel Models"
+  short_description: "Eloquent model and cast patterns"
+  default_prompt: "Use $laravel-models to design Eloquent models and relationships."

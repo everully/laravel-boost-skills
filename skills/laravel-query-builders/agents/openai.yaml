@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laravel Query Builders"
+  short_description: "Typed custom Eloquent builders"
+  default_prompt: "Use $laravel-query-builders to add composable query methods."
