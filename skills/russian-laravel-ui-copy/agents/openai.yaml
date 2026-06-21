@@ -1,4 +1,0 @@
-interface:
-  display_name: "Russian Laravel UI Copy"
-  short_description: "Russian UI copy for Laravel apps"
-  default_prompt: "Use $russian-laravel-ui-copy to write Russian copy for Laravel UI."

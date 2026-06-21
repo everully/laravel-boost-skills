@@ -43,6 +43,14 @@ it('creates an order with items', function () {
 });
 ```
 
+## Test Placement
+
+- Keep tests in `tests/Feature` and `tests/Unit`, never beside `app/*` files.
+- Put feature tests under `tests/Feature/<Domain>/...`; avoid new root-level feature tests unless the project already uses that convention.
+- Use surface subfolders when helpful: `Api`, `Http`, `Livewire`, `Actions`, `Commands`, `Jobs`, or `Events`.
+- Put unit tests under `tests/Unit/<Domain>/<Kind>` or mirror the tested app namespace or technical layer.
+- Keep shared test support in `tests/Pest.php`, `tests/TestCase.php`, `tests/Helpers.php`, `tests/Datasets`, and `tests/Fakes`.
+
 ## Rules
 
 - Prefer Pest tests unless the project already uses PHPUnit style.
@@ -50,8 +58,6 @@ it('creates an order with items', function () {
 - Use `route()` in HTTP tests instead of raw URLs.
 - Assert outcomes, database state, dispatched jobs/events, notifications, and visible UI state.
 - Avoid testing implementation details such as private methods or internal temporary variables.
-- Keep tests in `tests/Feature` and `tests/Unit`, not beside `app/*` files.
-- Organize test folders by domain and surface.
 - Mock external services at the boundary with fakes, null drivers, or explicit mocks.
 - Prefer the direct mock style: `$this->mock(Service::class)->shouldReceive('method')`.
 

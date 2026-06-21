@@ -22,33 +22,32 @@ npx skills add everully/laravel-boost-skills
 
 ### Foundation
 
-| Skill | Description |
-| --- | --- |
+| Skill                                                    | Description                                                               |
+|----------------------------------------------------------|---------------------------------------------------------------------------|
 | [laravel-boost-workflow](skills/laravel-boost-workflow/) | Use Laravel Boost tools and project context before changing Laravel code. |
-| [laravel-architecture](skills/laravel-architecture/) | Domain-first Laravel architecture and project structure. |
+| [laravel-architecture](skills/laravel-architecture/)     | Domain-first Laravel architecture and project structure.                  |
 
 ### Backend Patterns
 
-| Skill | Description |
-| --- | --- |
-| [laravel-actions](skills/laravel-actions/) | Domain action classes with explicit `handle()` methods. |
-| [laravel-dtos](skills/laravel-dtos/) | DTO conventions using Spatie Laravel Data. |
-| [laravel-enums](skills/laravel-enums/) | Backed enum conventions for statuses and options. |
-| [laravel-models](skills/laravel-models/) | Eloquent models, relationships, casts, and model boundaries. |
-| [laravel-query-builders](skills/laravel-query-builders/) | Typed custom Eloquent builders instead of local scopes. |
+| Skill                                                    | Description                                                  |
+|----------------------------------------------------------|--------------------------------------------------------------|
+| [laravel-actions](skills/laravel-actions/)               | Domain action classes with explicit `handle()` methods.      |
+| [laravel-dtos](skills/laravel-dtos/)                     | DTO conventions using Spatie Laravel Data.                   |
+| [laravel-enums](skills/laravel-enums/)                   | Backed enum conventions for statuses and options.            |
+| [laravel-models](skills/laravel-models/)                 | Eloquent models, relationships, casts, and model boundaries. |
+| [laravel-query-builders](skills/laravel-query-builders/) | Typed custom Eloquent builders instead of local scopes.      |
 
 ### Frontend Patterns
 
-| Skill | Description |
-| --- | --- |
-| [livewire-flux](skills/livewire-flux/) | Livewire components with Flux UI and class-based structure. |
-| [tailwind-alpine-ui](skills/tailwind-alpine-ui/) | Tailwind layout and Alpine.js interaction rules. |
-| [russian-laravel-ui-copy](skills/russian-laravel-ui-copy/) | Russian UI copy for Laravel, Blade, Livewire, and Flux apps. |
+| Skill                                                      | Description                                                  |
+|------------------------------------------------------------|--------------------------------------------------------------|
+| [livewire-flux](skills/livewire-flux/)                     | Livewire components with Flux UI and class-based structure.  |
+| [tailwind-alpine-ui](skills/tailwind-alpine-ui/)           | Tailwind layout and Alpine.js interaction rules.             |
 
 ### Testing
 
-| Skill | Description |
-| --- | --- |
+| Skill                                      | Description                                                         |
+|--------------------------------------------|---------------------------------------------------------------------|
 | [laravel-testing](skills/laravel-testing/) | Pest testing conventions, factories, mocks, and verification loops. |
 
 ## Design Principles
